@@ -3,328 +3,1795 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Cristiano Fuschilo — Currículo, Ensino e Pesquisa (UFCIRJ / UFRJ / MAFis)</title>
+  <title>Cristiano Fuschilo — Currículo Acadêmico, Ensino e Pesquisa (UFCIRJ / UFRJ / MAFis)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #f4f7fb;
-      --surface: #ffffff;
-      --primary: #0f3d5e;
-      --primary-light: #165b88;
-      --accent: #0d9488;
-      --text: #1e293b;
-      --muted: #475569;
-      --border: #e2e8f0;
-      --tag-bg: #eef6fa;
+      /* Paleta Editorial & Caderno de Laboratório */
+      --bg-paper: #F9F8F4;
+      --bg-subtle: #F1EFEA;
+      --bg-elevated: #FFFFFF;
+      --navy: #002B54;
+      --navy-hover: #001D3A;
+      --teal: #0E7490;
+      --teal-soft: #E0F2FE;
+      --ink: #111827;
+      --ink-secondary: #374151;
+      --muted: #6B7280;
+      --hairline: #DCD9D0;
+      --hairline-strong: #C5C1B6;
+      --gold: #9A6700;
+      --gold-soft: #FEF9EC;
+      --gold-border: #E5C77A;
+
+      --font-serif: "Newsreader", Georgia, serif;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: "JetBrains Mono", monospace;
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
+      font-family: var(--font-sans);
+      background-color: var(--bg-paper);
+      color: var(--ink);
+      line-height: 1.65;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      font-feature-settings: "cv02", "cv03", "cv04", "cv11";
     }
-    header {
-      background: linear-gradient(135deg, var(--primary), var(--primary-light));
-      color: #fff;
-      padding: 2.75rem 1.5rem;
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 clamp(1.25rem, 4vw, 2.5rem);
     }
-    .container { max-width: 1020px; margin: 0 auto; }
-    header h1 { font-size: 2.15rem; margin-bottom: 0.35rem; }
-    header .subtitle { font-size: 1rem; color: #cbd5e1; margin-bottom: 0.9rem; font-weight: 500; }
-    header p { color: #e2e8f0; max-width: 78ch; }
-    .badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.15rem; }
-    .badge {
-      background: rgba(255,255,255,0.14);
-      border: 1px solid rgba(255,255,255,0.25);
-      padding: 0.25rem 0.75rem;
-      border-radius: 999px;
-      font-size: 0.85rem;
+
+    /* 1. Barra Institucional Integrada (Sem caixa isolada, apenas filete editorial) */
+    .masthead {
+      border-bottom: 1px solid var(--hairline);
+      padding: 1.15rem 0;
     }
-    nav {
-      background: var(--surface);
-      border-bottom: 1px solid var(--border);
-      position: sticky;
-      top: 0;
-      z-index: 10;
-    }
-    nav .container {
+
+    .masthead-inner {
       display: flex;
+      align-items: center;
+      justify-content: space-between;
       flex-wrap: wrap;
-      gap: 1.1rem;
-      padding: 0.75rem 1.5rem;
+      gap: 1.25rem;
     }
-    nav a {
-      font-size: 0.88rem;
-      color: var(--primary);
+
+    .inst-logos {
+      display: flex;
+      align-items: center;
+      gap: 1.35rem;
+      flex-wrap: wrap;
+    }
+
+    .inst-logos img {
+      display: block;
+      width: auto;
+      object-fit: contain;
+      mix-blend-mode: multiply;
+    }
+
+    .logo-ufcirj {
+      height: 44px;
+    }
+
+    .logo-bsi {
+      height: 40px;
+    }
+
+    .masthead-sep {
+      width: 1px;
+      height: 34px;
+      background-color: var(--hairline-strong);
+    }
+
+    .registry-links {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+    }
+
+    .registry-link {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--ink-secondary);
       text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding-bottom: 2px;
+      border-bottom: 1px solid transparent;
+      transition: color 0.15s ease, border-color 0.15s ease;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .registry-link span.prefix {
+      color: var(--muted);
+      text-transform: uppercase;
+      font-size: 0.7rem;
+      letter-spacing: 0.04em;
+    }
+
+    .registry-link:hover {
+      color: var(--teal);
+      border-bottom-color: var(--teal);
+    }
+
+    /* 2. Hero Assimétrico (Split Editorial + Ficha Técnica) */
+    header.hero {
+      padding: clamp(2.5rem, 5vw, 4rem) 0 clamp(2.5rem, 4.5vw, 3.5rem);
+      border-bottom: 1px solid var(--hairline-strong);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.65fr) minmax(280px, 0.95fr);
+      gap: clamp(2rem, 4vw, 3.5rem);
+      align-items: start;
+    }
+
+    .hero-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .hero-kicker::before {
+      content: "";
+      display: inline-block;
+      width: 22px;
+      height: 1.5px;
+      background-color: var(--teal);
+    }
+
+    header.hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.65rem, 5vw, 3.85rem);
+      font-weight: 700;
+      line-height: 1.06;
+      letter-spacing: -0.025em;
+      color: var(--navy);
+      margin-bottom: 0.9rem;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1.05rem, 1.5vw, 1.18rem);
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.45;
+      margin-bottom: 1.25rem;
+      max-width: 56ch;
+    }
+
+    .hero-lead {
+      font-size: 1rem;
+      color: var(--ink-secondary);
+      line-height: 1.72;
+      max-width: 64ch;
+    }
+
+    .hero-lead strong {
+      color: var(--navy);
       font-weight: 600;
     }
-    nav a:hover { color: var(--accent); }
-    main { padding: 2rem 1.5rem 3.5rem; display: grid; gap: 1.5rem; }
-    section {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.6rem;
-      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+
+    /* Ficha Técnica Lateral do Hero */
+    .hero-dossier {
+      border-top: 2px solid var(--navy);
+      border-bottom: 1px solid var(--hairline-strong);
+      padding: 1.25rem 0;
+      display: grid;
+      gap: 0.95rem;
     }
-    h2 {
-      font-size: 1.3rem;
-      color: var(--primary);
-      margin-bottom: 1rem;
-      padding-bottom: 0.45rem;
-      border-bottom: 2px solid var(--border);
+
+    .dossier-row {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 1px solid var(--hairline);
     }
-    h3 {
-      font-size: 1.05rem;
-      color: var(--primary-light);
-      margin: 1.1rem 0 0.6rem;
+
+    .dossier-row:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
     }
-    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.2rem; }
-    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
-    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.9rem; margin: 1.1rem 0; }
-    .stat-card {
-      background: #f8fafc;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 0.9rem;
-      text-align: center;
+
+    .dossier-label {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
     }
-    .stat-num { font-size: 1.5rem; font-weight: 700; color: var(--accent); }
-    .stat-label { font-size: 0.8rem; color: var(--muted); }
-    .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-    .tag {
-      background: var(--tag-bg);
-      color: var(--primary);
-      border: 1px solid #cfe3ee;
-      padding: 0.32rem 0.75rem;
-      border-radius: 8px;
+
+    .dossier-value {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .dossier-value a {
+      color: var(--navy);
+      text-decoration: none;
+      border-bottom: 1px solid var(--hairline-strong);
+      transition: color 0.15s, border-color 0.15s;
+    }
+
+    .dossier-value a:hover {
+      color: var(--teal);
+      border-bottom-color: var(--teal);
+    }
+
+    .copy-email-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      margin-top: 0.35rem;
+      background: transparent;
+      border: 1px solid var(--hairline-strong);
+      color: var(--navy);
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 500;
+      padding: 0.32rem 0.65rem;
+      border-radius: 4px;
+      cursor: pointer;
+      width: fit-content;
+      transition: all 0.15s ease;
+    }
+
+    .copy-email-btn:hover {
+      border-color: var(--navy);
+      background-color: var(--bg-subtle);
+    }
+
+    /* Navegação Mobile (Horizontal Compacta) */
+    .mobile-nav {
+      display: none;
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(249, 248, 244, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--hairline);
+      overflow-x: auto;
+      white-space: nowrap;
+    }
+
+    .mobile-nav .container {
+      display: flex;
+      gap: 1.25rem;
+      padding-top: 0.7rem;
+      padding-bottom: 0.7rem;
+    }
+
+    .mobile-nav a {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      text-decoration: none;
+    }
+
+    .mobile-nav a:hover {
+      color: var(--navy);
+    }
+
+    /* 3. Corpo Principal: Índice Lateral Sticky + Fluxo Editorial */
+    .editorial-layout {
+      display: grid;
+      grid-template-columns: 220px minmax(0, 1fr);
+      gap: clamp(2rem, 4vw, 4rem);
+      padding-top: 3rem;
+      padding-bottom: 5rem;
+      align-items: start;
+    }
+
+    aside.toc-sidebar {
+      position: sticky;
+      top: 2rem;
+    }
+
+    .toc-title {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 0.85rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .toc-list {
+      list-style: none;
+      display: grid;
+      gap: 0.15rem;
+    }
+
+    .toc-list a {
+      display: flex;
+      align-items: baseline;
+      gap: 0.65rem;
+      padding: 0.42rem 0;
       font-size: 0.88rem;
       font-weight: 500;
+      color: var(--ink-secondary);
+      text-decoration: none;
+      border-left: 2px solid transparent;
+      padding-left: 0.65rem;
+      margin-left: -0.65rem;
+      transition: color 0.15s ease, border-color 0.15s ease;
     }
-    .project-card {
-      background: #f8fafc;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 1rem;
-    }
-    .project-card h4 { color: var(--primary); margin-bottom: 0.3rem; font-size: 0.98rem; }
-    .project-card p { font-size: 0.88rem; color: var(--muted); }
-    .item { margin-bottom: 1.1rem; }
-    .item:last-child { margin-bottom: 0; }
-    .item-title { font-weight: 600; color: var(--text); }
-    .item-meta { font-size: 0.9rem; color: var(--muted); }
-    ul { padding-left: 1.25rem; }
-    li { margin-bottom: 0.45rem; }
-    a { color: var(--primary); text-decoration: none; font-weight: 500; }
-    a:hover { text-decoration: underline; }
-    footer {
-      text-align: center;
+
+    .toc-list a span.num {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
       color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .toc-list a:hover,
+    .toc-list a.active {
+      color: var(--navy);
+      font-weight: 600;
+      border-left-color: var(--teal);
+    }
+
+    .toc-list a.active span.num {
+      color: var(--teal);
+    }
+
+    /* Seções Editoriais (Sem caixas, divididas por filetes e espaço negativo) */
+    main.content-stream {
+      display: grid;
+      gap: 3.75rem;
+    }
+
+    section.chapter {
+      scroll-margin-top: 2rem;
+    }
+
+    .chapter-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      padding-bottom: 0.75rem;
+      margin-bottom: 1.65rem;
+      border-bottom: 1.5px solid var(--navy);
+    }
+
+    .chapter-title-wrap {
+      display: flex;
+      align-items: baseline;
+      gap: 0.75rem;
+    }
+
+    .chapter-num {
+      font-family: var(--font-mono);
       font-size: 0.85rem;
-      padding: 1.5rem;
+      font-weight: 600;
+      color: var(--teal);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .chapter-header h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.55rem, 2.5vw, 1.95rem);
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: -0.015em;
+      line-height: 1.2;
+    }
+
+    .chapter-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+
+    h3.subhead {
+      font-family: var(--font-sans);
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin: 2rem 0 1rem;
+      letter-spacing: -0.01em;
+    }
+
+    /* Identificação & Vínculos */
+    .identity-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem 2.5rem;
+    }
+
+    .kv-list {
+      display: grid;
+      gap: 0.85rem;
+    }
+
+    .kv-item {
+      border-bottom: 1px solid var(--hairline);
+      padding-bottom: 0.75rem;
+    }
+
+    .kv-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .kv-label {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin-bottom: 0.2rem;
+    }
+
+    .kv-val {
+      font-size: 0.94rem;
+      color: var(--ink);
+      line-height: 1.55;
+    }
+
+    .kv-val a {
+      color: var(--navy);
+      font-weight: 600;
+      text-decoration: none;
+      border-bottom: 1px solid var(--hairline-strong);
+    }
+
+    .kv-val a:hover {
+      color: var(--teal);
+      border-bottom-color: var(--teal);
+    }
+
+    /* Áreas de Interesse (Taxonomia Técnica Limpa) */
+    .taxonomy-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+    }
+
+    .tax-pill {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--navy);
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--hairline-strong);
+      padding: 0.38rem 0.78rem;
+      border-radius: 4px;
+      transition: border-color 0.15s, background-color 0.15s;
+    }
+
+    .tax-pill:hover {
+      border-color: var(--teal);
+      background-color: var(--bg-elevated);
+    }
+
+    /* Formação Acadêmica (Linha do Tempo Tabular) */
+    .edu-list {
+      display: grid;
+      gap: 1.5rem;
+    }
+
+    .edu-entry {
+      display: grid;
+      grid-template-columns: 155px minmax(0, 1fr);
+      gap: 1.25rem;
+      padding-bottom: 1.4rem;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .edu-entry:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .edu-period {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--teal);
+      font-variant-numeric: tabular-nums;
+      padding-top: 0.15rem;
+    }
+
+    .edu-degree {
+      font-family: var(--font-serif);
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.3;
+      margin-bottom: 0.35rem;
+    }
+
+    .edu-details {
+      font-size: 0.92rem;
+      color: var(--ink-secondary);
+      line-height: 1.6;
+    }
+
+    .edu-details strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* Pesquisa MAFis & Faixa Telemétrica */
+    .research-intro {
+      font-size: 0.98rem;
+      color: var(--ink-secondary);
+      line-height: 1.72;
+      max-width: 68ch;
+      margin-bottom: 1.65rem;
+    }
+
+    .telemetry-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-top: 1px solid var(--hairline-strong);
+      border-bottom: 1px solid var(--hairline-strong);
+      margin-bottom: 2rem;
+    }
+
+    .telemetry-cell {
+      padding: 1.15rem 1rem;
+      border-right: 1px solid var(--hairline);
+    }
+
+    .telemetry-cell:last-child {
+      border-right: none;
+    }
+
+    .telemetry-num {
+      font-family: var(--font-serif);
+      font-size: 2.15rem;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .telemetry-label {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-top: 0.45rem;
+    }
+
+    /* Lista de Publicações com Ano Tabular */
+    .pub-list {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .pub-item {
+      display: grid;
+      grid-template-columns: 58px minmax(0, 1fr);
+      gap: 1rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--hairline);
+      align-items: baseline;
+    }
+
+    .pub-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .pub-year {
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--navy);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .pub-body {
+      font-size: 0.93rem;
+      color: var(--ink-secondary);
+      line-height: 1.6;
+    }
+
+    .pub-authors {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .pub-title {
+      font-style: italic;
+      color: var(--ink);
+    }
+
+    .pub-link {
+      display: inline-block;
+      margin-left: 0.35rem;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--teal);
+      text-decoration: none;
+      border-bottom: 1px solid var(--teal);
+    }
+
+    .pub-link:hover {
+      color: var(--navy);
+      border-bottom-color: var(--navy);
+    }
+
+    /* Honrarias e Prêmios */
+    .motion-banner {
+      background-color: var(--gold-soft);
+      border-left: 4px solid var(--gold);
+      border-top: 1px solid var(--gold-border);
+      border-right: 1px solid var(--gold-border);
+      border-bottom: 1px solid var(--gold-border);
+      padding: 1.35rem 1.5rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .motion-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--gold);
+      margin-bottom: 0.3rem;
+    }
+
+    .motion-banner h3 {
+      font-family: var(--font-serif);
+      font-size: 1.28rem;
+      font-weight: 700;
+      color: #5C3D00;
+      margin-bottom: 0.4rem;
+    }
+
+    .motion-banner p {
+      font-size: 0.92rem;
+      color: #6E4A00;
+      line-height: 1.6;
+      max-width: 68ch;
+    }
+
+    .awards-table {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1rem 2rem;
+    }
+
+    .award-row {
+      padding: 0.85rem 0;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .award-rank {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 0.2rem;
+    }
+
+    .award-name {
+      font-weight: 700;
+      font-size: 0.96rem;
+      color: var(--ink);
+      margin-bottom: 0.15rem;
+    }
+
+    .award-venue {
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    /* Ensino e Orientações */
+    .courses-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+      padding: 1.25rem;
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--hairline);
+    }
+
+    .course-col h4 {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--navy);
+      margin-bottom: 0.75rem;
+      padding-bottom: 0.45rem;
+      border-bottom: 1px solid var(--hairline-strong);
+    }
+
+    .course-col ul {
+      list-style: none;
+      display: grid;
+      gap: 0.45rem;
+    }
+
+    .course-col li {
+      font-size: 0.9rem;
+      color: var(--ink-secondary);
+      padding-left: 0.95rem;
+      position: relative;
+    }
+
+    .course-col li::before {
+      content: "—";
+      position: absolute;
+      left: 0;
+      color: var(--teal);
+      font-size: 0.8rem;
+    }
+
+    /* Portfólio de Projetos em Dois Níveis */
+    .filter-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin: 1.25rem 0 1.35rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .filter-btn {
+      background: transparent;
+      border: 1px solid var(--hairline-strong);
+      color: var(--ink-secondary);
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      font-weight: 500;
+      padding: 0.36rem 0.75rem;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--navy);
+      color: var(--navy);
+    }
+
+    .filter-btn.active {
+      background-color: var(--navy);
+      border-color: var(--navy);
+      color: #FFFFFF;
+    }
+
+    .project-count-label {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    /* Projetos Premiados em Destaque (2 Colunas com Borda Fina) */
+    .featured-projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.15rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .project-item {
+      background-color: var(--bg-elevated);
+      border: 1px solid var(--hairline-strong);
+      padding: 1.2rem 1.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.75rem;
+      transition: border-color 0.15s ease;
+    }
+
+    .project-item:hover {
+      border-color: var(--navy);
+    }
+
+    .project-item.is-featured {
+      border-top: 3px solid var(--gold);
+    }
+
+    .project-item.hidden {
+      display: none;
+    }
+
+    .project-tag-line {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .project-distinction {
+      font-family: var(--font-mono);
+      font-size: 0.71rem;
+      font-weight: 600;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .project-domain {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--teal);
+      text-transform: uppercase;
+    }
+
+    .project-item h4 {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.25;
+      margin-bottom: 0.4rem;
+    }
+
+    .project-item p {
+      font-size: 0.89rem;
+      color: var(--ink-secondary);
+      line-height: 1.58;
+    }
+
+    .project-footer {
+      font-size: 0.79rem;
+      color: var(--muted);
+      padding-top: 0.6rem;
+      border-top: 1px solid var(--hairline);
+      line-height: 1.45;
+    }
+
+    /* Séries Históricas e Extensão */
+    .series-list {
+      display: grid;
+      gap: 1.15rem;
+      margin-top: 1rem;
+    }
+
+    .series-entry {
+      padding: 1.1rem 1.25rem;
+      background-color: var(--bg-subtle);
+      border-left: 3px solid var(--teal);
+    }
+
+    .series-entry h4 {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 0.35rem;
+    }
+
+    .series-entry p {
+      font-size: 0.89rem;
+      color: var(--ink-secondary);
+      line-height: 1.62;
+    }
+
+    /* Experiência Profissional (Tabela Editorial) */
+    .career-list {
+      display: grid;
+    }
+
+    .career-row {
+      display: grid;
+      grid-template-columns: 155px minmax(0, 1fr);
+      gap: 1rem;
+      padding: 0.8rem 0;
+      border-bottom: 1px solid var(--hairline);
+      align-items: baseline;
+    }
+
+    .career-row:last-child {
+      border-bottom: none;
+    }
+
+    .career-span {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .career-role {
+      font-size: 0.94rem;
+      color: var(--ink-secondary);
+    }
+
+    .career-role strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.84em;
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--hairline);
+      padding: 0.08rem 0.35rem;
+      border-radius: 3px;
+      color: var(--navy);
+    }
+
+    /* Rodapé */
+    footer {
+      border-top: 1.5px solid var(--navy);
+      padding: 2rem 0 2.75rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .footer-inner strong {
+      color: var(--navy);
+    }
+
+    /* Responsividade */
+    @media (max-width: 980px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+      .editorial-layout {
+        grid-template-columns: 1fr;
+        padding-top: 2rem;
+      }
+      aside.toc-sidebar {
+        display: none;
+      }
+      .mobile-nav {
+        display: block;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .telemetry-strip {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .telemetry-cell:nth-child(2) {
+        border-right: none;
+      }
+      .telemetry-cell:nth-child(1),
+      .telemetry-cell:nth-child(2) {
+        border-bottom: 1px solid var(--hairline);
+      }
+      .edu-entry,
+      .career-row,
+      .pub-item {
+        grid-template-columns: 1fr;
+        gap: 0.25rem;
+      }
+      .masthead-sep {
+        display: none;
+      }
+      .logo-ufcirj {
+        height: 36px;
+      }
+      .logo-bsi {
+        height: 34px;
+      }
     }
   </style>
 </head>
 <body>
-  <header>
-    <div class="container">
-      <h1>Cristiano Fuschilo</h1>
-      <div class="subtitle">@prof-fuschilo · Agentes Inteligentes em Mercados Artificiais e Inteligência Artificial</div>
-      <p>
-        Professor efetivo (EBTT) e Coordenador do Bacharelado em Sistemas de Informação na
-        Universidade Federal de Ciência e Inovação do Rio de Janeiro : Campus Maria da Graça
-        (antigo CEFET/RJ), pesquisador do grupo MAFis — Mundos Artificiais em Finanças
-        (UFCIRJ & PPGI/UFRJ) e doutorando em Informática na UFRJ (início em 2026).
-      </p>
-      <div class="badges">
-        <span class="badge">E-mail: cristiano.fuschilo@cefet-rj.br</span>
-        <span class="badge">Lattes ID: 1214558945534442</span>
-        <span class="badge">ORCID: 0000-0003-2050-8074</span>
-        <span class="badge">Citações: FUSCHILO, C. · FUSCHILO, CRISTIANO</span>
+
+  <!-- Barra Institucional Integrada -->
+  <div class="masthead">
+    <div class="container masthead-inner">
+      <div class="inst-logos">
+        <img
+          src="data:image/png;base64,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"
+          alt="UFCIRJ — Universidade Federal de Ciência e Inovação do Rio de Janeiro — Campus Maria da Graça"
+          class="logo-ufcirj"
+        />
+        <span class="masthead-sep" aria-hidden="true"></span>
+        <img
+          src="data:image/png;base64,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"
+          alt="Bacharelado em Sistemas de Informação — Sistemas, Pessoas, Informação"
+          class="logo-bsi"
+        />
       </div>
+      <div class="registry-links">
+        <a class="registry-link" href="https://busca-cv-lattes.cnpq.br/curriculo/1214558945534442" target="_blank" rel="noopener">
+          <span class="prefix">Lattes</span> 1214558945534442
+        </a>
+        <a class="registry-link" href="http://orcid.org/0000-0003-2050-8074" target="_blank" rel="noopener">
+          <span class="prefix">ORCID</span> 0000-0003-2050-8074
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero Assimétrico -->
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-kicker">Portfólio Acadêmico &amp; Científico · @prof-fuschilo</div>
+        <h1>Cristiano Fuschilo</h1>
+        <p class="hero-subtitle">
+          Professor Efetivo (EBTT) e Coordenador do Bacharelado em Sistemas de Informação · UFCIRJ Campus Maria da Graça
+        </p>
+        <p class="hero-lead">
+          Pesquisador do grupo <strong>MAFis — Mundos Artificiais em Finanças</strong> (UFCIRJ &amp; PPGI/UFRJ) e doutorando em Informática na Universidade Federal do Rio de Janeiro (UFRJ). Atua na interseção entre Modelagem Baseada em Agentes, Mercados Artificiais, Inteligência Artificial, Robótica Educacional e Desenvolvimento Tecnológico.
+        </p>
+      </div>
+
+      <aside class="hero-dossier" aria-label="Ficha de contato e citação">
+        <div class="dossier-row">
+          <span class="dossier-label">Contato Institucional</span>
+          <span class="dossier-value">
+            <a href="mailto:cristiano.fuschilo@cefet-rj.br">cristiano.fuschilo@cefet-rj.br</a>
+          </span>
+          <button type="button" class="copy-email-btn" id="copy-email-btn" data-email="cristiano.fuschilo@cefet-rj.br">
+            Copiar e-mail
+          </button>
+        </div>
+        <div class="dossier-row">
+          <span class="dossier-label">Citações Bibliográficas</span>
+          <span class="dossier-value">FUSCHILO, C. · FUSCHILO, CRISTIANO</span>
+        </div>
+        <div class="dossier-row">
+          <span class="dossier-label">Lotação &amp; Campus</span>
+          <span class="dossier-value">Campus Maria da Graça · Rio de Janeiro — RJ</span>
+        </div>
+        <div class="dossier-row">
+          <span class="dossier-label">Fomento &amp; Bases</span>
+          <span class="dossier-value">
+            <a href="https://busca-cv-lattes.cnpq.br/fomento-cnpq/1214558945534442" target="_blank" rel="noopener">Perfil Fomento CNPq</a>
+          </span>
+        </div>
+      </aside>
     </div>
   </header>
 
-  <nav>
+  <!-- Navegação Compacta Mobile -->
+  <nav class="mobile-nav" aria-label="Navegação rápida">
     <div class="container">
-      <a href="#identificacao">Identificação</a>
-      <a href="#interesses">Áreas de Interesse</a>
-      <a href="#formacao">Formação</a>
-      <a href="#pesquisa">Pesquisa &amp; Produção</a>
-      <a href="#ensino">Ensino &amp; Projetos</a>
-      <a href="#experiencia">Experiência</a>
+      <a href="#identificacao">01 Identificação</a>
+      <a href="#interesses">02 Interesses</a>
+      <a href="#formacao">03 Formação</a>
+      <a href="#pesquisa">04 Pesquisa &amp; MAFis</a>
+      <a href="#honrarias">05 Honrarias</a>
+      <a href="#ensino">06 Ensino &amp; Projetos</a>
+      <a href="#experiencia">07 Experiência</a>
     </div>
   </nav>
 
-  <main class="container">
-    <section id="identificacao">
-      <h2>Identificação e Vínculos Institucionais</h2>
-      <div class="grid-2">
-        <div>
-          <p><strong>Nome completo:</strong> Cristiano Fuschilo</p>
-          <p><strong>Atuação institucional:</strong> Professor EBTT e Coordenador do Bacharelado em Sistemas de Informação (UFCIRJ Campus Maria da Graça)</p>
-          <p><strong>Grupo de pesquisa:</strong> MAFis — Mundos Artificiais em Finanças (UFCIRJ Campus Maria da Graça e PPGI/UFRJ)</p>
-          <p><strong>Endereço profissional:</strong> Rua Miguel Ângelo, 96 — Maria da Graça, CEP 20785-220, Rio de Janeiro — RJ, Brasil</p>
-          <p><strong>Telefone:</strong> <a href="tel:2132785502">(21) 3278-5502</a></p>
-        </div>
-        <div>
-          <p><strong>E-mail:</strong> <a href="mailto:cristiano.fuschilo@cefet-rj.br">cristiano.fuschilo@cefet-rj.br</a></p>
-          <p><strong>Currículo Lattes:</strong> <a href="https://busca-cv-lattes.cnpq.br/curriculo/1214558945534442" target="_blank" rel="noopener">1214558945534442</a></p>
-          <p><strong>ORCID:</strong> <a href="http://orcid.org/0000-0003-2050-8074" target="_blank" rel="noopener">0000-0003-2050-8074</a></p>
-          <p><strong>Fomento CNPq:</strong> <a href="https://busca-cv-lattes.cnpq.br/fomento-cnpq/1214558945534442" target="_blank" rel="noopener">Perfil CNPq</a></p>
-          <p><strong>Site institucional:</strong> <a href="http://www.cefet-rj.br/" target="_blank" rel="noopener">cefet-rj.br</a></p>
-        </div>
-      </div>
-    </section>
-
-    <section id="interesses">
-      <h2>Áreas de Interesse</h2>
-      <div class="tags">
-        <span class="tag">Modelagem Baseada em Agentes</span>
-        <span class="tag">Mercados Artificiais</span>
-        <span class="tag">Inteligência Artificial</span>
-        <span class="tag">Assistentes Virtuais Inteligentes</span>
-        <span class="tag">Ciência de Dados</span>
-        <span class="tag">Automação</span>
-        <span class="tag">Robótica</span>
-        <span class="tag">Internet das Coisas (IoT)</span>
-        <span class="tag">Inovação Educacional</span>
-        <span class="tag">Aprendizagem Baseada em Projetos</span>
-      </div>
-    </section>
-
-    <section id="formacao">
-      <h2>Formação Acadêmica</h2>
-      <div class="item">
-        <div class="item-title">2026 — em andamento | Doutorando em Informática · Universidade Federal do Rio de Janeiro (UFRJ)</div>
-        <div class="item-meta">Tese: <em>Agentes Investidores em um Mercado Artificial Simulado à B3: Modelagem Baseada em Agentes Aplicada à Análise de Investidores no Mercado de Ações Brasileira - Mundo Artificial em Finanças</em></div>
-        <div class="item-meta">Orientação: Prof. Dr. Eber Assis Schmitz · Coorientação: Sildenir Alves Ribeiro (Pós-doutorando)</div>
-        <div class="item-meta">Palavras-chave: Modelagem Baseada em Agentes, Agentes Inteligentes, Simulação, Mercado de Ações</div>
-      </div>
-      <div class="item">
-        <div class="item-title">2019 – 2022 | Mestrado em Informática · Universidade Federal do Rio de Janeiro (UFRJ)</div>
-        <div class="item-meta">Dissertação: <em>Avaliação de Assistentes Virtuais Inteligentes: Aplicando Análise Envoltória de Dados (DEA)</em></div>
-        <div class="item-meta">Orientação: Prof. Dr. Eber Assis Schmitz · Palavras-chave: Assistentes Virtuais Inteligentes, Análise Envoltória de Dados, Avaliação de AVI's</div>
-      </div>
-      <div class="item">
-        <div class="item-title">2003 – 2003 | Especialização em Análise, Projeto e Gerência de Sistemas · PUC-Rio</div>
-        <div class="item-meta">Carga horária: 540h (<code>ISPN</code>)</div>
-      </div>
-      <div class="item">
-        <div class="item-title">1993 – 1998 | Graduação em Processamento de Dados · PUC-Rio</div>
-        <div class="item-meta">Título: <code>Album Digital</code></div>
-      </div>
-    </section>
-
-    <section id="pesquisa">
-      <h2>Pesquisa — MAFis (UFCIRJ & PPGI/UFRJ)</h2>
-      <p>
-        O grupo de pesquisa <strong>MAFis — Mundos Artificiais em Finanças</strong> atua com simulações complexas,
-        ecossistemas multiagente (ABMS) e inteligência artificial para replicar, estudar e antecipar o
-        comportamento emergente de mercados financeiros, reunindo <strong>6 pesquisadores</strong>,
-        <strong>6 frentes de pesquisa</strong>, <strong>2 instituições</strong> (UFCIRJ e PPGI/UFRJ)
-        e simulações com <strong>140 agentes sintéticos autônomos</strong> (incluindo perfis como fundamentalistas,
-        chartistas e ruído, além de cenários como choque de liquidez).
-      </p>
-      <div class="stats">
-        <div class="stat-card"><div class="stat-num">6</div><div class="stat-label">Pesquisadores</div></div>
-        <div class="stat-card"><div class="stat-num">6</div><div class="stat-label">Frentes de Pesquisa</div></div>
-        <div class="stat-card"><div class="stat-num">140</div><div class="stat-label">Agentes Sintéticos</div></div>
-        <div class="stat-card"><div class="stat-num">2</div><div class="stat-label">Instituições (UFCIRJ e UFRJ)</div></div>
-      </div>
-
-      <h3>Produção Científica</h3>
-      <ul>
-        <li><strong>2026 |  FUSCHILO, C.; PASSOS, G. G. F. G.; RIBEIRO, S. A.; SCHMITZ, E. A.; JESUS, R. M. S.; FRAGA, H.:</strong> <em>Concorrência entre varejo físico e comércio eletrônico em um modelo baseado em agentes (Revista da Micro e Pequena Empresa).</li>
-        <li><strong>2025 | SANTOS, R. O.; FERREIRA, E.; FUSCHILO, C.:</strong> <em>Simulação Baseada em Agentes e Indicadores em ILPIs: Um Estudo para o Desenvolvimento do GeronTrack</em> (Anais do XIX WESAAC — ABMS, Simulação).</li>
-        <li><strong>2021 | FUSCHILO, C.; SCHMITZ, E. A.; FEIJÓ, M.:</strong> <em>Uma Proposta para Seleção de Portfólios Eficientes Utilizando Análise Envoltória de Dados (DEA)</em> (18th CONTECSI — Finanças Quantitativas, DEA).</li>
-        <li><strong>2019 | FUSCHILO, C.; ALENCAR, A. J.; SCHMITZ, E. A.:</strong> <em>Proposta de uma Metodologia de Avaliação de Assistentes Virtuais Inteligentes: Aplicando DEA</em>.</li>
-        <li><strong>2017 | LIMA, A. S.; RIBEIRO, S. A.; ALMEIDA, L. F.; FUSCHILO, C.:</strong> <em>Um Sistema de Comunicação via Socket em uma Rede Wi‑Fi para Controle de um Robô de Inspeção</em>.</li>
+  <!-- Layout Editorial Principal -->
+  <div class="container editorial-layout">
+    <aside class="toc-sidebar" aria-label="Sumário da página">
+      <div class="toc-title">Índice Curricular</div>
+      <ul class="toc-list">
+        <li><a href="#identificacao"><span class="num">01</span> Identificação</a></li>
+        <li><a href="#interesses"><span class="num">02</span> Áreas de Interesse</a></li>
+        <li><a href="#formacao"><span class="num">03</span> Formação</a></li>
+        <li><a href="#pesquisa"><span class="num">04</span> Pesquisa &amp; MAFis</a></li>
+        <li><a href="#honrarias"><span class="num">05</span> Honrarias &amp; Prêmios</a></li>
+        <li><a href="#ensino"><span class="num">06</span> Ensino &amp; Projetos</a></li>
+        <li><a href="#experiencia"><span class="num">07</span> Experiência</a></li>
       </ul>
-      <p class="item-meta" style="margin-top: 0.6rem;">
-        Outras produções listadas no repositório do MAFis abrangem Mercados Artificiais, ABMS, DEA, Educação Financeira / OBInvest, Engenharia de Software, Otimização, Simulação e Modelagem (trabalhos de 2018 a 2026).
-      </p>
-    </section>
+    </aside>
 
-    <section id="ensino">
-      <h2>Atividades de Ensino, Orientações e Projetos</h2>
-      <div class="grid-2">
-        <div>
-          <h3>Disciplinas Ministradas (Graduação)</h3>
-          <ul>
-            <li>Projeto Final I e II</li>
-            <li>Fábrica de Software I, II e III</li>
-            <li>Algoritmos e Estruturas de Dados I e II</li>
-            <li>Desenvolvimento de Aplicativo</li>
-            <li>Linguagem de Programação I</li>
-            <li>Robótica</li>
-            <li>Programação em Python</li>
-          </ul>
+    <main class="content-stream">
+
+      <!-- 01. Identificação -->
+      <section class="chapter" id="identificacao">
+        <div class="chapter-header">
+          <div class="chapter-title-wrap">
+            <span class="chapter-num">01</span>
+            <h2>Identificação e Vínculos Institucionais</h2>
+          </div>
+          <span class="chapter-kicker">Perfil Docente</span>
         </div>
-        <div>
-          <h3>Disciplinas Anteriores no Ensino Técnico</h3>
-          <ul>
-            <li>Lógica e Algoritmos (C)</li>
-            <li>Programação Visual para a Indústria I (C/C++)</li>
-            <li>Programação Visual para a Indústria II (VB)</li>
-            <li>Arquitetura e Operação de Computadores</li>
-            <li>Banco de Dados</li>
-          </ul>
+        <div class="identity-grid">
+          <div class="kv-list">
+            <div class="kv-item">
+              <div class="kv-label">Nome Completo</div>
+              <div class="kv-val">Cristiano Fuschilo</div>
+            </div>
+            <div class="kv-item">
+              <div class="kv-label">Atuação Institucional</div>
+              <div class="kv-val">Professor EBTT (Dedicação Exclusiva) e Coordenador do Bacharelado em Sistemas de Informação — <strong>UFCIRJ Campus Maria da Graça</strong> (antigo CEFET/RJ)</div>
+            </div>
+            <div class="kv-item">
+              <div class="kv-label">Grupo de Pesquisa</div>
+              <div class="kv-val">MAFis — Mundos Artificiais em Finanças (UFCIRJ &amp; PPGI/UFRJ)</div>
+            </div>
+          </div>
+          <div class="kv-list">
+            <div class="kv-item">
+              <div class="kv-label">Endereço Profissional</div>
+              <div class="kv-val">Rua Miguel Ângelo, 96 — Maria da Graça, CEP 20785-220, Rio de Janeiro — RJ, Brasil</div>
+            </div>
+            <div class="kv-item">
+              <div class="kv-label">Telefone &amp; E-mail</div>
+              <div class="kv-val"><a href="tel:2132785502">(21) 3278-5502</a> · <a href="mailto:cristiano.fuschilo@cefet-rj.br">cristiano.fuschilo@cefet-rj.br</a></div>
+            </div>
+            <div class="kv-item">
+              <div class="kv-label">Identificadores Acadêmicos</div>
+              <div class="kv-val">
+                Lattes: <a href="https://busca-cv-lattes.cnpq.br/curriculo/1214558945534442" target="_blank" rel="noopener">1214558945534442</a><br />
+                ORCID: <a href="http://orcid.org/0000-0003-2050-8074" target="_blank" rel="noopener">0000-0003-2050-8074</a>
+              </div>
+            </div>
+          </div>
         </div>
+      </section>
+
+      <!-- 02. Áreas de Interesse -->
+      <section class="chapter" id="interesses">
+        <div class="chapter-header">
+          <div class="chapter-title-wrap">
+            <span class="chapter-num">02</span>
+            <h2>Áreas de Interesse</h2>
+          </div>
+          <span class="chapter-kicker">Linhas de Atuação</span>
+        </div>
+        <div class="taxonomy-grid">
+          <span class="tax-pill">Modelagem Baseada em Agentes</span>
+          <span class="tax-pill">Mercados Artificiais</span>
+          <span class="tax-pill">Inteligência Artificial</span>
+          <span class="tax-pill">Assistentes Virtuais Inteligentes</span>
+          <span class="tax-pill">Ciência de Dados</span>
+          <span class="tax-pill">Automação</span>
+          <span class="tax-pill">Robótica</span>
+          <span class="tax-pill">Internet das Coisas (IoT)</span>
+          <span class="tax-pill">Inovação Educacional</span>
+          <span class="tax-pill">Aprendizagem Baseada em Projetos</span>
+        </div>
+      </section>
+
+      <!-- 03. Formação Acadêmica -->
+      <section class="chapter" id="formacao">
+        <div class="chapter-header">
+          <div class="chapter-title-wrap">
+            <span class="chapter-num">03</span>
+            <h2>Formação Acadêmica</h2>
+          </div>
+          <span class="chapter-kicker">Titulação</span>
+        </div>
+        <div class="edu-list">
+          <div class="edu-entry">
+            <div class="edu-period">2026 — Atual</div>
+            <div>
+              <div class="edu-degree">Doutorado em Informática · Universidade Federal do Rio de Janeiro (UFRJ)</div>
+              <div class="edu-details">
+                <strong>Tese:</strong> <em>Agentes Investidores em um Mercado Artificial Simulado à B3: Modelagem Baseada em Agentes Aplicada à Análise de Investidores no Mercado de Ações Brasileira - Mundo Artificial em Finanças</em><br />
+                <strong>Orientação:</strong> Prof. Dr. Eber Assis Schmitz · <strong>Coorientação:</strong> Sildenir Alves Ribeiro (Pós-doutorando)<br />
+                <strong>Palavras-chave:</strong> Modelagem Baseada em Agentes, Agentes Inteligentes, Simulação, Mercado de Ações
+              </div>
+            </div>
+          </div>
+
+          <div class="edu-entry">
+            <div class="edu-period">2019 — 2022</div>
+            <div>
+              <div class="edu-degree">Mestrado em Informática · Universidade Federal do Rio de Janeiro (UFRJ)</div>
+              <div class="edu-details">
+                <strong>Dissertação:</strong> <em>Avaliação de Assistentes Virtuais Inteligentes: Aplicando Análise Envoltória de Dados (DEA)</em><br />
+                <strong>Orientação:</strong> Prof. Dr. Eber Assis Schmitz · <strong>Palavras-chave:</strong> Assistentes Virtuais Inteligentes, Análise Envoltória de Dados, Avaliação de AVI's
+              </div>
+            </div>
+          </div>
+
+          <div class="edu-entry">
+            <div class="edu-period">2003 — 2003</div>
+            <div>
+              <div class="edu-degree">Especialização em Análise, Projeto e Gerência de Sistemas · PUC-Rio</div>
+              <div class="edu-details">Carga horária: 540h (<code>ISPN</code>)</div>
+            </div>
+          </div>
+
+          <div class="edu-entry">
+            <div class="edu-period">1993 — 1998</div>
+            <div>
+              <div class="edu-degree">Graduação em Processamento de Dados · PUC-Rio</div>
+              <div class="edu-details">Trabalho de conclusão: <code>Album Digital</code></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04. Pesquisa MAFis -->
+      <section class="chapter" id="pesquisa">
+        <div class="chapter-header">
+          <div class="chapter-title-wrap">
+            <span class="chapter-num">04</span>
+            <h2>Pesquisa — MAFis (UFCIRJ &amp; PPGI/UFRJ)</h2>
+          </div>
+          <span class="chapter-kicker">Mundos Artificiais em Finanças</span>
+        </div>
+
+        <p class="research-intro">
+          O laboratório <strong>MAFis — Mundos Artificiais em Finanças</strong> desenvolve simulações complexas, ecossistemas multiagente (ABMS) e modelos de inteligência artificial para replicar, estudar e antecipar o comportamento emergente de mercados financeiros, integrando perfis de agentes fundamentalistas, chartistas e de ruído em cenários como choques de liquidez.
+        </p>
+
+        <div class="telemetry-strip" aria-label="Indicadores do laboratório MAFis">
+          <div class="telemetry-cell">
+            <div class="telemetry-num">6</div>
+            <div class="telemetry-label">Pesquisadores</div>
+          </div>
+          <div class="telemetry-cell">
+            <div class="telemetry-num">6</div>
+            <div class="telemetry-label">Frentes de Pesquisa</div>
+          </div>
+          <div class="telemetry-cell">
+            <div class="telemetry-num">140</div>
+            <div class="telemetry-label">Agentes Sintéticos</div>
+          </div>
+          <div class="telemetry-cell">
+            <div class="telemetry-num">2</div>
+            <div class="telemetry-label">Instituições (UFCIRJ &amp; UFRJ)</div>
+          </div>
+        </div>
+
+        <h3 class="subhead">Produção Científica Selecionada</h3>
+        <div class="pub-list">
+          <div class="pub-item">
+            <div class="pub-year">2026</div>
+            <div class="pub-body">
+              <span class="pub-authors">FUSCHILO, C.; PASSOS, G. G. F. G.; RIBEIRO, S. A.; SCHMITZ, E. A.; JESUS, R. M. S.; FRAGA, H.</span>
+              <span class="pub-title">Concorrência entre varejo físico e comércio eletrônico em um modelo baseado em agentes.</span>
+              Revista da Micro e Pequena Empresa.
+              <a class="pub-link" href="https://www.cc.faccamp.br/ojs-2.4.8-2/index.php/RMPE/article/view/2217" target="_blank" rel="noopener">Acessar artigo ↗</a>
+            </div>
+          </div>
+
+          <div class="pub-item">
+            <div class="pub-year">2025</div>
+            <div class="pub-body">
+              <span class="pub-authors">SANTOS, R. O.; FERREIRA, E.; FUSCHILO, C.</span>
+              <span class="pub-title">Simulação Baseada em Agentes e Indicadores em ILPIs: Um Estudo para o Desenvolvimento do GeronTrack.</span>
+              Anais do XIX WESAAC — ABMS, Simulação.
+            </div>
+          </div>
+
+          <div class="pub-item">
+            <div class="pub-year">2021</div>
+            <div class="pub-body">
+              <span class="pub-authors">FUSCHILO, C.; SCHMITZ, E. A.; FEIJÓ, M.</span>
+              <span class="pub-title">Uma Proposta para Seleção de Portfólios Eficientes Utilizando Análise Envoltória de Dados (DEA).</span>
+              18th CONTECSI — Finanças Quantitativas, DEA.
+            </div>
+          </div>
+
+          <div class="pub-item">
+            <div class="pub-year">2019</div>
+            <div class="pub-body">
+              <span class="pub-authors">FUSCHILO, C.; ALENCAR, A. J.; SCHMITZ, E. A.</span>
+              <span class="pub-title">Proposta de uma Metodologia de Avaliação de Assistentes Virtuais Inteligentes: Aplicando DEA.</span>
+            </div>
+          </div>
+
+          <div class="pub-item">
+            <div class="pub-year">2017</div>
+            <div class="pub-body">
+              <span class="pub-authors">LIMA, A. S.; RIBEIRO, S. A.; ALMEIDA, L. F.; FUSCHILO, C.</span>
+              <span class="pub-title">Um Sistema de Comunicação via Socket em uma Rede Wi‑Fi para Controle de um Robô de Inspeção.</span>
+            </div>
+          </div>
+
+          <div class="pub-item">
+            <div class="pub-year">2012</div>
+            <div class="pub-body">
+              <span class="pub-authors">RIBEIRO, S. A.; FUSCHILO, C.; CLUA, E. W. G.; CORREA, J. S. S.; MENDONÇA JR., F. D.</span>
+              <span class="pub-title">A Model Based on Multi-Agent for Interactive Storytelling.</span>
+              Anais da Semana de Extensão 2012 — CEFET/RJ, ISBN 978-85-7068-009-9, p. 278.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05. Honrarias e Prêmios -->
+      <section class="chapter" id="honrarias">
+        <div class="chapter-header">
+          <div class="chapter-title-wrap">
+            <span class="chapter-num">05</span>
+            <h2>Honrarias, Prêmios e Distinções</h2>
+          </div>
+          <span class="chapter-kicker">Reconhecimento Público &amp; Científico</span>
+        </div>
+
+        <div class="motion-banner">
+          <div class="motion-eyebrow">Distinção Legislativa · Registro Lattes</div>
+          <h3>Moção — Câmara Municipal do Rio de Janeiro</h3>
+          <p>
+            Honraria concedida pela <strong>Câmara Municipal do Rio de Janeiro</strong> em reconhecimento à relevância da atuação docente, educacional e de estímulo à ciência, tecnologia e inovação junto aos estudantes.
+          </p>
+        </div>
+
+        <div class="awards-table">
+          <div class="award-row">
+            <div class="award-rank">2021 · 4º Lugar EXPOTEC</div>
+            <div class="award-name">ToxiScan: Plataforma de Detecção de Gases Nocivos</div>
+            <div class="award-venue">Engenharia e Tecnologias — SEPEX 2021 (CEFET/RJ)</div>
+          </div>
+          <div class="award-row">
+            <div class="award-rank">2020 · 2º Lugar EXPOTEC</div>
+            <div class="award-name">Alimentador de Pets IoT</div>
+            <div class="award-venue">Ciências Agrárias — SEPEX 2020 (CEFET/RJ)</div>
+          </div>
+          <div class="award-row">
+            <div class="award-rank">2020 · 4º Lugar EXPOTEC</div>
+            <div class="award-name">Bionic Hand</div>
+            <div class="award-venue">Ciências Biológicas e da Saúde — SEPEX 2020 (CEFET/RJ)</div>
+          </div>
+          <div class="award-row">
+            <div class="award-rank">2020 · 4º Lugar EXPOTEC</div>
+            <div class="award-name">EcoBoat</div>
+            <div class="award-venue">Ciências Exatas e da Terra — SEPEX 2020 (CEFET/RJ)</div>
+          </div>
+          <div class="award-row">
+            <div class="award-rank">2019 · 2º Lugar Estadual</div>
+            <div class="award-name">PCB Express — XIII FECTI</div>
+            <div class="award-venue">Desenvolvimento de Tecnologia — Fundação CECIERJ</div>
+          </div>
+          <div class="award-row">
+            <div class="award-rank">2019 · 1º Lugar EXPOTEC Rio'</div>
+            <div class="award-name">PCB Express</div>
+            <div class="award-venue">Categoria Mecânica — SEPEX 2019 (CEFET/RJ)</div>
+          </div>
+          <div class="award-row">
+            <div class="award-rank">2019 · 1º Lugar EXPOTEC Rio'</div>
+            <div class="award-name">DraganD</div>
+            <div class="award-venue">Categoria Automobilística / Transporte — SEPEX 2019 (CEFET/RJ)</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06. Ensino, Orientações e Projetos -->
+      <section class="chapter" id="ensino">
+        <div class="chapter-header">
+          <div class="chapter-title-wrap">
+            <span class="chapter-num">06</span>
+            <h2>Ensino, Orientações e Projetos</h2>
+          </div>
+          <span class="chapter-kicker">UFCIRJ Campus Maria da Graça</span>
+        </div>
+
+        <div class="courses-grid">
+          <div class="course-col">
+            <h4>Disciplinas Ministradas · Graduação</h4>
+            <ul>
+              <li>Projeto Final I e II</li>
+              <li>Fábrica de Software I, II e III</li>
+              <li>Algoritmos e Estruturas de Dados I e II</li>
+              <li>Desenvolvimento de Aplicativo</li>
+              <li>Linguagem de Programação I</li>
+              <li>Robótica</li>
+              <li>Programação em Python</li>
+            </ul>
+          </div>
+          <div class="course-col">
+            <h4>Disciplinas Anteriores · Ensino Técnico</h4>
+            <ul>
+              <li>Lógica e Algoritmos (C)</li>
+              <li>Programação Visual para a Indústria I (C/C++)</li>
+              <li>Programação Visual para a Indústria II (VB)</li>
+              <li>Arquitetura e Operação de Computadores</li>
+              <li>Banco de Dados</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3 class="subhead">Orientações Concluídas (Graduação — TCC)</h3>
+        <div class="pub-list">
+          <div class="pub-item">
+            <div class="pub-year">2024</div>
+            <div class="pub-body">
+              <span class="pub-authors">Fernanda Pereira Muniz:</span>
+              <span class="pub-title">Aplicação para Otimização da Gestão de Pessoal na Atlântica Soluções.</span>
+            </div>
+          </div>
+          <div class="pub-item">
+            <div class="pub-year">2023</div>
+            <div class="pub-body">
+              <span class="pub-authors">Vanessa Gonçalves Pais da Silva:</span>
+              <span class="pub-title">Um Estudo de Caso sobre Problemas de Implantação de Software Off‑the‑Shelf em um Órgão Público Brasileiro.</span>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="subhead">Portfólio de Projetos Tecnológicos e Inovação</h3>
+        <div class="filter-toolbar">
+          <div class="filter-group" role="group" aria-label="Filtrar projetos">
+            <button class="filter-btn active" data-filter="all">Todos (17)</button>
+            <button class="filter-btn" data-filter="premiado">Premiados (6)</button>
+            <button class="filter-btn" data-filter="iot">IoT &amp; Sistemas Inteligentes (7)</button>
+            <button class="filter-btn" data-filter="robotica">Robótica, CNC &amp; Assistiva (10)</button>
+          </div>
+          <span class="project-count-label" id="project-count-label">Exibindo 17 projetos</span>
+        </div>
+
+        <div class="featured-projects" id="projects-grid">
+          <article class="project-item is-featured" data-tags="premiado robotica">
+            <div>
+              <div class="project-tag-line">
+                <span class="project-distinction">2º Lugar XIII FECTI · 1º EXPOTEC</span>
+                <span class="project-domain">CNC &amp; Hardware</span>
+              </div>
+              <h4>PCB Express</h4>
+              <p>Prototipadora CNC cartesiana (eixos X e Y) de baixo custo controlada por Arduino UNO e CNC Shield para traçado automatizado de placas de circuito impresso via <code>.gcode</code>.</p>
+            </div>
+            <div class="project-footer">2019 · Coorientação (c/ Prof. Jair Medeiros Jr.) · Equipe: Thamiris B. de Paula, Eduardo A. da Silva</div>
+          </article>
+
+          <article class="project-item is-featured" data-tags="premiado iot">
+            <div>
+              <div class="project-tag-line">
+                <span class="project-distinction">4º Lugar EXPOTEC · Finalista FECTI</span>
+                <span class="project-domain">IoT &amp; Sensores</span>
+              </div>
+              <h4>ToxiScan</h4>
+              <p>Plataforma portátil baseada em Arduino R3 e sensores MQ-2/MQ-7 com display OLED e alertas audiovisuais para detecção de gases inflamáveis e tóxicos (GLP, CO, metano e fumaça).</p>
+            </div>
+            <div class="project-footer">2019–2021 · Orientação (c/ Profs. Jair Medeiros Jr. e Leandro Samyn) · Equipe: Gabriel R. A. Lima, Marcos S. Guerra, Karlos P. N. Fernandes</div>
+          </article>
+
+          <article class="project-item is-featured" data-tags="premiado iot">
+            <div>
+              <div class="project-tag-line">
+                <span class="project-distinction">2º Lugar EXPOTEC · Finalista FECTI</span>
+                <span class="project-domain">IoT</span>
+              </div>
+              <h4>Alimentador para Pets IoT</h4>
+              <p>Sistema automatizado de alimentação animal baseado em Internet das Coisas (NodeMCU ESP8266 e app Blynk) com acionamento remoto, dosagem de porções e agendamento.</p>
+            </div>
+            <div class="project-footer">2019–2020 · Orientação (c/ Prof. Jair Medeiros Jr.) · Equipe: Mateus L. P. Gomes, Guilherme D. de Aguiar, Alexandre F. de Souza</div>
+          </article>
+
+          <article class="project-item is-featured" data-tags="premiado robotica">
+            <div>
+              <div class="project-tag-line">
+                <span class="project-distinction">1º Lugar EXPOTEC Rio'</span>
+                <span class="project-domain">Automotiva</span>
+              </div>
+              <h4>DraganD</h4>
+              <p>Projeto tecnológico na área automotiva e de transportes desenvolvido no Campus Maria da Graça, premiado em 1º lugar na categoria Automobilística/Transporte.</p>
+            </div>
+            <div class="project-footer">2019 · Orientação (c/ Prof. Eden R. Nunes Jr.) · Equipe: Raian P. C. Machado, Luiz A. A. Figueiredo, Zanon A. S. Jorge, Lucas S. Genuino</div>
+          </article>
+
+          <article class="project-item is-featured" data-tags="premiado robotica">
+            <div>
+              <div class="project-tag-line">
+                <span class="project-distinction">4º Lugar EXPOTEC</span>
+                <span class="project-domain">Robótica Assistiva</span>
+              </div>
+              <h4>Bionic Hand</h4>
+              <p>Protótipo de prótese robótica de mão biônica aplicada à tecnologia assistiva e engenharia biomédica.</p>
+            </div>
+            <div class="project-footer">2020 · Orientação (c/ Prof. Jair Medeiros Jr.) · Equipe: Arthur S. L. Prado, Gabriel M. M. C. Glioche, Samuel L. G. de Almeida</div>
+          </article>
+
+          <article class="project-item is-featured" data-tags="premiado robotica">
+            <div>
+              <div class="project-tag-line">
+                <span class="project-distinction">4º Lugar EXPOTEC</span>
+                <span class="project-domain">Robótica Ambiental</span>
+              </div>
+              <h4>Ecoboat</h4>
+              <p>Embarcação autônoma sustentável voltada ao monitoramento ambiental e coleta de resíduos em recursos hídricos.</p>
+            </div>
+            <div class="project-footer">2020 · Orientação (c/ Prof. Jair Medeiros Jr.) · Equipe: Isabela H. de Souza, Lays A. D. Ferreira, Patrícia S. Soares</div>
+          </article>
+
+          <article class="project-item" data-tags="robotica">
+            <div>
+              <div class="project-tag-line">
+                <span class="project-domain">Tecnologia Assistiva</span>
+              </div>
+              <h4>Eye to Blind: Luva Inteligente</h4>
+              <p>Tecnologia assistiva alternativa à bengala tradicional com sensor ultrassônico HC-SR04 e feedback tátil por motor vibracall modulado via PWM para deficientes visuais.</p>
+            </div>
+            <div class="project-footer">2018 · XII FECTI &amp; SEPEX · Equipe: Rafael R. Vianna, Carolina C. M. de Souza, Beatriz S. S. Ribeiro</div>
+          </article>
+
+          <article class="project-item" data-tags="robotica">
+            <div>
+              <div class="project-tag-line">
+                <span class="project-domain">Sistemas Embarcados</span>
+              </div>
+              <h4>SDM — Sistema de Defesa Marítima</h4>
+              <p>Protótipo de radar embarcado com varredura ultrassônica em motor de passo, interface visual e alertas audiovisuais para prevenção de colisões marítimas.</p>
+            </div>
+            <div class="project-footer">2018 · XII FECTI (Projeto Investigatório) · Equipe: Thamyres C. de Oliveira, Eduardo A. da Silva, Thaiane M. Monteiro</div>
+          </article>
+
+          <article class="project-item" data-tags="robotica">
+            <div>
+              <div class="project-tag-line">
+                <span class="project-domain">Veículos Autônomos</span>
+              </div>
+              <h4>Protótipo do Veículo do Futuro</h4>
+              <p>Veículo terrestre autônomo em escala reduzida controlado pelo microcontrolador <em>Cefetino</em> e componentes eletrônicos reutilizados.</p>
+            </div>
+            <div class="project-footer">2017–2018 · XII FECTI &amp; SEPEX · Equipe: Arthur C. de Oliveira, Leandro G. de Oliveira, Rafael F. S. Cruz</div>
+          </article>
+
+          <article class="project-item" data-tags="robotica">
+            <div>
+              <div class="project-tag-line">
+                <span class="project-domain">Robótica Educacional</span>
+              </div>
+              <h4>RBO e WALL-E</h4>
+              <p>Protótipos robóticos educacionais autônomos em Arduino com sensores seguidores de linha e ultrassônicos para desvio de obstáculos e divulgação científica.</p>
+            </div>
+            <div class="project-footer">2018 · SEPEX · Equipe: Darcele C. Leão, Eduardo A. da Silva, Igor G. F. Santos, Luiz F. R. Martins, Luiz M. P. Torre, Thamiris B. de Paula</div>
+          </article>
+
+          <article class="project-item" data-tags="iot">
+            <div>
+              <div class="project-tag-line">
+                <span class="project-domain">Saúde Digital</span>
+              </div>
+              <h4>PAS — Pediatric Assistance System</h4>
+              <p>Balança antropométrica inteligente integrada a banco de dados e aplicação web (Google Web Toolkit) para apoio clínico em unidades pediátricas.</p>
+            </div>
+            <div class="project-footer">2017 · SEPEX · Equipe: Fernando G. L. S. dos Santos, Gabriel A. Marinho, Matheus R. S. de Azevedo</div>
+          </article>
+
+          <article class="project-item" data-tags="iot">
+            <div>
+              <div class="project-tag-line">
+                <span class="project-domain">Ambientes Inteligentes</span>
+              </div>
+              <h4>SOI — Sistema Ostium Imperium</h4>
+              <p>Sistema de controle de acesso e gestão de ocupação de salas inteligentes via RFID, teclado numérico e aplicativo Android com registro de frequência.</p>
+            </div>
+            <div class="project-footer">2017 · SEPEX (c/ Prof. Carlos E. Pantoja) · Equipe: Bruna O. Coelho, Mileny M. Loyolla, Yasmin S. de Lima e outros</div>
+          </article>
+
+          <article class="project-item" data-tags="iot">
+            <div>
+              <div class="project-tag-line">
+                <span class="project-domain">Sensoriamento Remoto</span>
+              </div>
+              <h4>MonitorAged</h4>
+              <p>Sistema de sensoriamento residencial não invasivo para monitoramento remoto em tempo real da segurança e bem-estar de idosos.</p>
+            </div>
+            <div class="project-footer">2016 · SEPEX · Equipe: Fernando G. L. S. dos Santos, Gabriel A. Marinho, Matheus R. S. de Azevedo</div>
+          </article>
+
+          <article class="project-item" data-tags="iot">
+            <div>
+              <div class="project-tag-line">
+                <span class="project-domain">Automação &amp; RFID</span>
+              </div>
+              <h4>Sistema de Autoatendimento Comercial</h4>
+              <p>Esteira automatizada controlada por microcontroladores com leitura de tags RFID/NFC e software desktop para registro autônomo de produtos e pagamentos.</p>
+            </div>
+            <div class="project-footer">2016 · SEPEX · Equipe: Renan S. O. Castro, Hanna Oliveira, Anna Elisa O. Donda</div>
+          </article>
+
+          <article class="project-item" data-tags="iot">
+            <div>
+              <div class="project-tag-line">
+                <span class="project-domain">Tecnologia Educacional</span>
+              </div>
+              <h4>Smart Lens Projector (SLP)</h4>
+              <p>Integração entre aplicativo Android e projetor multimídia para compartilhamento em tempo real de conteúdos visuais em sala de aula nos smartphones dos alunos.</p>
+            </div>
+            <div class="project-footer">2015 · Semana de Extensão (c/ Prof. Sildenir A. Ribeiro) · Equipe: Fabiana F. Rocha, Gabriel A. Belas, Marcio B. B. S. Guimarães</div>
+          </article>
+
+          <article class="project-item" data-tags="robotica">
+            <div>
+              <div class="project-tag-line">
+                <span class="project-domain">Robótica Aérea</span>
+              </div>
+              <h4>DragonDrone</h4>
+              <p>Drone de voo autônomo desenvolvido para competições tecnológicas e pesquisa aplicada em robótica aérea.</p>
+            </div>
+            <div class="project-footer">Projeto de Extensão e Inovação · Campus Maria da Graça</div>
+          </article>
+
+          <article class="project-item" data-tags="robotica">
+            <div>
+              <div class="project-tag-line">
+                <span class="project-domain">Engenharia Biomédica</span>
+              </div>
+              <h4>Respirador Mecânico Covid‑19</h4>
+              <p>Protótipo emergencial de suporte ventilatório desenvolvido com manufatura aditiva (impressão 3D).</p>
+            </div>
+            <div class="project-footer">Projeto de Extensão e Inovação · Campus Maria da Graça</div>
+          </article>
+        </div>
+
+        <h3 class="subhead">Ensino, Extensão Institucional e Olimpíadas Científicas</h3>
+        <div class="series-list">
+          <div class="series-entry">
+            <h4>Coordenação Local da Olimpíada Brasileira de Informática — OBI / SBC (2019–2021)</h4>
+            <p>Atuação como Coordenador Local da <strong>XXI OBI (2019)</strong>, <strong>XXII OBI (2020)</strong> e <strong>XXIII OBI (2021)</strong> no CEFET/RJ – Campus Maria da Graça, mobilizando e preparando estudantes dos ensinos técnico e superior (certificação oficial da Sociedade Brasileira de Computação).</p>
+          </div>
+          <div class="series-entry">
+            <h4>Projeto Integrador: Criando seu Próprio Microcontrolador — "Cefetino" (2016)</h4>
+            <p>Concepção, desenho de placa de circuito impresso (PCI), corrosão, soldagem e gravação de bootloader em microcontroladores ATmega328P para fabricação de placa compatível com Arduino UNO de baixo custo envolvendo 8 equipes (32 estudantes) na <strong>SEPEX 2016</strong> (em parceria com Prof. Jair Medeiros Junior).</p>
+          </div>
+          <div class="series-entry">
+            <h4>Séries de Robótica Educacional, Automação e Eletrônica Aplicada (2011–2017)</h4>
+            <p>
+              <strong>Robótica Educacional com LEGO e LabVIEW (2011–2013):</strong> 6 projetos orientados em parceria com Prof. Alexandre Lima (<em>Guitarra usando Robô LEGO</em>, <em>Manipulador Robótico</em>, <em>Robô Controlado via Web/iPhone</em>, <em>Luta de Robô</em>, <em>Mini Jhony – Robô Bípede Atirador</em> e <em>Robô Seguidor</em>).<br />
+              <strong>Automação Discreta e Sistemas Microcontrolados (2014–2016):</strong> 6 projetos orientados em parceria com Prof. Jair Medeiros Junior (<em>Mesa XY com SCADA/OPC</em>, <em>Hexaedro Regular Arduino</em>, <em>Genius</em>, <em>Sala Inteligente com CLP/Ladder</em>, <em>Memória de Elefante</em> e <em>Sistema de Controle de Vazão</em>).<br />
+              <strong>Práticas Laboratoriais de Eletrônica Analógica, Fontes Reguladas e Normas Técnicas (2015–2017):</strong> 15 projetos orientados em parceria com Prof. Manoel Rui Gomes Maravalhas abrangendo fontes lineares/reguladas (78XX/79XX e LM317), transformadores, PCIs, eletromagnetismo e normas NBR 5410 e NBR 14039.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 07. Experiência Profissional -->
+      <section class="chapter" id="experiencia">
+        <div class="chapter-header">
+          <div class="chapter-title-wrap">
+            <span class="chapter-num">07</span>
+            <h2>Experiência Profissional</h2>
+          </div>
+          <span class="chapter-kicker">Trajetória</span>
+        </div>
+        <div class="career-list">
+          <div class="career-row">
+            <div class="career-span">2008 — Presente</div>
+            <div class="career-role"><strong>Professor EBTT em Dedicação Exclusiva</strong> — UFCIRJ (Campus Maria da Graça)</div>
+          </div>
+          <div class="career-row">
+            <div class="career-span">2004</div>
+            <div class="career-role"><strong>Consultor em Análise e Projetos</strong> — Ágora Corretora</div>
+          </div>
+          <div class="career-row">
+            <div class="career-span">2001 — 2002</div>
+            <div class="career-role"><strong>Instrutor de Multimídia</strong> — iSeven Informática</div>
+          </div>
+          <div class="career-row">
+            <div class="career-span">2000 — 2001</div>
+            <div class="career-role"><strong>Gerente de Projeto</strong> — Mesa de Luz Produtora</div>
+          </div>
+          <div class="career-row">
+            <div class="career-span">1998 — 2004</div>
+            <div class="career-role"><strong>Gerente e Analista de Projetos</strong> — Be! Interactive</div>
+          </div>
+          <div class="career-row">
+            <div class="career-span">1997 — 1998</div>
+            <div class="career-role"><strong>Programador Multimídia</strong> — Hicom Comunicação Integrada</div>
+          </div>
+          <div class="career-row">
+            <div class="career-span">1994 — 1996</div>
+            <div class="career-role"><strong>Monitor e Estagiário</strong> — PUC‑Rio</div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>Cristiano Fuschilo</strong> · Professor EBTT &amp; Coordenador do Bacharelado em Sistemas de Informação · UFCIRJ Campus Maria da Graça
       </div>
-
-      <h3>Orientações Concluídas</h3>
-      <ul>
-        <li><strong>2024 | Fernanda Pereira Muniz:</strong> <em>Aplicação para Otimização da Gestão de Pessoal na Atlântica Soluções</em>.</li>
-        <li><strong>2023 | Vanessa Gonçalves Pais da Silva:</strong> <em>Um Estudo de Caso sobre Problemas de Implantação de Software Off‑the‑Shelf em um Órgão Público Brasileiro</em>.</li>
-      </ul>
-
-      <h3>Projetos de Extensão e Inovação</h3>
-      <div class="grid-3">
-        <div class="project-card">
-          <h4>DragonDrone</h4>
-          <p>Drone de voo autônomo para competições tecnológicas.</p>
-        </div>
-        <div class="project-card">
-          <h4>Toxiscan</h4>
-          <p>Sistema para detecção e alerta de gases tóxicos.</p>
-        </div>
-        <div class="project-card">
-          <h4>Ecoboat</h4>
-          <p>Embarcação autônoma para coleta de resíduos.</p>
-        </div>
-        <div class="project-card">
-          <h4>Alimentador de Pets IoT</h4>
-          <p>Dispositivo automatizado conectado à internet.</p>
-        </div>
-        <div class="project-card">
-          <h4>Respirador Mecânico Covid‑19</h4>
-          <p>Protótipo emergencial com impressão 3D.</p>
-        </div>
-        <div class="project-card">
-          <h4>WALL-E</h4>
-          <p>Robô educacional para oficinas e divulgação científica.</p>
-        </div>
-        <div class="project-card">
-          <h4>Protótipo do Veículo do Futuro</h4>
-          <p>Veículo terrestre autônomo em escala reduzida.</p>
-        </div>
+      <div>
+        MAFis — Mundos Artificiais em Finanças (UFCIRJ &amp; PPGI/UFRJ)
       </div>
-    </section>
+    </div>
+  </footer>
 
-    <section id="experiencia">
-      <h2>Experiência Profissional</h2>
-      <ul>
-        <li><strong>2008–Presente:</strong> Professor EBTT em Dedicação Exclusiva – UFCIRJ</li>
-        <li><strong>2004:</strong> Consultor em Análise e Projetos – Ágora Corretora</li>
-        <li><strong>2001–2002:</strong> Instrutor de Multimídia – iSeven Informática</li>
-        <li><strong>2000–2001:</strong> Gerente de Projeto – Mesa de Luz Produtora</li>
-        <li><strong>1998–2004:</strong> Gerente e Analista de Projetos – Be! Interactive</li>
-        <li><strong>1997–1998:</strong> Programador Multimídia – Hicom Comunicação Integrada</li>
-        <li><strong>1994–1996:</strong> Monitor e Estagiário – PUC‑Rio</li>
-      </ul>
-    </section>
-  </main>
+  <script>
+    (function () {
+      // Filtro de Projetos com Contador Dinâmico
+      const buttons = document.querySelectorAll('.filter-btn');
+      const cards = document.querySelectorAll('#projects-grid .project-item');
+      const countLabel = document.getElementById('project-count-label');
+
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          buttons.forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          const filter = btn.getAttribute('data-filter');
+          let visibleCount = 0;
+
+          cards.forEach((card) => {
+            if (filter === 'all') {
+              card.classList.remove('hidden');
+              visibleCount++;
+            } else {
+              const tags = (card.getAttribute('data-tags') || '').split(' ');
+              const show = tags.includes(filter);
+              card.classList.toggle('hidden', !show);
+              if (show) visibleCount++;
+            }
+          });
+
+          if (countLabel) {
+            countLabel.textContent = `Exibindo ${visibleCount} ${visibleCount === 1 ? 'projeto' : 'projetos'}`;
+          }
+        });
+      });
+
+      // Copiar E-mail Institucional
+      const copyBtn = document.getElementById('copy-email-btn');
+      if (copyBtn) {
+        copyBtn.addEventListener('click', () => {
+          const email = copyBtn.getAttribute('data-email');
+          if (navigator.clipboard && email) {
+            navigator.clipboard.writeText(email).then(() => {
+              const originalText = copyBtn.textContent;
+              copyBtn.textContent = 'E-mail copiado';
+              setTimeout(() => {
+                copyBtn.textContent = originalText;
+              }, 2000);
+            });
+          }
+        });
+      }
+
+      // Destaque automático no índice lateral conforme rolagem
+      const sections = document.querySelectorAll('section.chapter');
+      const navLinks = document.querySelectorAll('.toc-list a');
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              const id = entry.target.getAttribute('id');
+              navLinks.forEach((link) => {
+                link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
+              });
+            }
+          });
+        },
+        { rootMargin: '-18% 0px -70% 0px' }
+      );
+
+      sections.forEach((sec) => observer.observe(sec));
+    })();
+  </script>
 </body>
 </html>
