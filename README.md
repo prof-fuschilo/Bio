@@ -3,9 +3,9 @@
 > **@prof-fuschilo** · Professor EBTT & Coordenador do Bacharelado em Sistemas de Informação (**UFCIRJ — Campus Maria da Graça**) · Pesquisador no **MAFis — Mundos Artificiais em Finanças** (**UFCIRJ** & **PPGI/UFRJ**) · Doutorando em Informática (**UFRJ**)
 
 <p align="left">
-  <img src="assets/UFCIRJcoloridaMG.png" alt="Logo UFCIRJ — Campus Maria da Graça" height="56" />
+  <img src="img/UFCIRJcoloridaMG.png" alt="Logo UFCIRJ — Campus Maria da Graça" height="56" />
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="assets/png color horizontal.png" alt="Logo Bacharelado em Sistemas de Informação" height="52" />
+  <img src="img/png color horizontal.png" alt="Logo Bacharelado em Sistemas de Informação" height="52" />
 </p>
 
 ---
