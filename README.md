@@ -87,17 +87,17 @@ O laboratório **MAFis — Mundos Artificiais em Finanças** atua com simulaçõ
 
 ## Prêmios, Honrarias e Distinções
 
-### Honraria Legislativa
-- **Moção — Câmara Municipal do Rio de Janeiro:** Honraria concedida pela **Câmara Municipal do Rio de Janeiro** (registrada no Currículo Lattes) em reconhecimento à relevante atuação docente, educacional e de incentivo à ciência, tecnologia e inovação junto aos estudantes.
+>### Honraria Legislativa
+>- **Moção — Câmara Municipal do Rio de Janeiro:** Honraria concedida pela **Câmara Municipal do Rio de Janeiro** (registrada no Currículo Lattes) em reconhecimento à relevante atuação docente, educacional e de incentivo à ciência, tecnologia e inovação junto aos estudantes.
 
 ### Premiações em Feiras Científicas e Tecnológicas
-- **2021 | 4º Lugar — EXPOTEC (Engenharia e Tecnologias):** *ToxiScan: Uma Plataforma de Detecção de Gases Nocivos* (SEPEX 2021 / CEFET-RJ).
-- **2020 | 2º Lugar — EXPOTEC (Ciências Agrárias):** *Alimentador de Pets IoT* (SEPEX 2020 / CEFET-RJ).
-- **2020 | 4º Lugar — EXPOTEC (Ciências Biológicas e da Saúde):** *Bionic Hand* (SEPEX 2020 / CEFET-RJ).
-- **2020 | 4º Lugar — EXPOTEC (Ciências Exatas e da Terra):** *EcoBoat* (SEPEX 2020 / CEFET-RJ).
-- **2019 | 2º Lugar — Desenvolvimento de Tecnologia:** *PCB Express* (**XIII FECTI** — Feira de Ciência, Tecnologia e Inovação do Estado do Rio de Janeiro / Fundação CECIERJ).
-- **2019 | 1º Lugar — EXPOTEC Rio' Mecânica:** *PCB Express* (SEPEX 2019 / CEFET-RJ).
-- **2019 | 1º Lugar — EXPOTEC Rio' Automobilística/Transporte:** *DraganD* (SEPEX 2019 / CEFET-RJ).
+- **2021 | 4º Lugar — ToxiScan: Uma Plataforma de Detecção de Gases Nocivos** *(EXPOTEC - Engenharia e Tecnologias: SEPEX / CEFET-RJ).*
+- **2020 | 2º Lugar — Alimentador de Pets IoT** *(EXPOTEC - Ciências Agrárias: SEPEX / CEFET-RJ).*
+- **2020 | 4º Lugar — Bionic Hand** *(EXPOTEC - Ciências Biológicas e da Saúde: SEPEX / CEFET-RJ).*
+- **2020 | 4º Lugar — EcoBoat** *(EXPOTEC - Ciências Exatas e da Terra: SEPEX / CEFET-RJ).*
+- **2019 | 1º Lugar — DraganD** *(EXPOTEC Rio' - Automobilística/Transporte: SEPEX / CEFET-RJ).*
+- **2019 | 1º Lugar — PCB Express** *(EXPOTEC Rio' - Mecânica: SEPEX / CEFET-RJ).*
+- **2019 | 2º Lugar — PCB Express** *(**XIII FECTI - Desenvolvimento de Tecnologia:** Feira de Ciência, Tecnologia e Inovação do Estado do Rio de Janeiro / Fundação CECIERJ).*
 
 ---
 
@@ -118,12 +118,12 @@ O laboratório **MAFis — Mundos Artificiais em Finanças** atua com simulaçõ
 ## Projetos de Desenvolvimento Tecnológico, Ensino e Extensão
 
 ### Protótipos Tecnológicos e Feiras Científicas (2015–2021)
-- **PCB Express (2019) — 🏆 2º Lugar XIII FECTI · 1º EXPOTEC:** Prototipadora CNC cartesiana (eixos X/Y) controlada por Arduino UNO e CNC Shield para confecção de placas de circuito impresso via `.gcode` *(Thamiris B. de Paula, Eduardo A. da Silva; c/ Prof. Jair Medeiros Jr.)*.
-- **ToxiScan (2019–2021) — 🏆 4º Lugar EXPOTEC · Finalista XIII FECTI:** Plataforma portátil em Arduino R3 e sensores MQ-2/MQ-7 com display OLED para detecção de gases inflamáveis e tóxicos *(Gabriel R. A. Lima, Marcos S. Guerra, Karlos P. N. Fernandes; c/ Profs. Jair Medeiros Jr. e Leandro Samyn)*.
-- **Alimentador para Pets IoT (2019–2020) — 🏆 2º Lugar EXPOTEC · Finalista XIII FECTI:** Sistema automatizado baseado em NodeMCU (ESP8266) e app Blynk com acionamento remoto e dosagem programada *(Mateus L. P. Gomes, Guilherme D. de Aguiar, Alexandre F. de Souza; c/ Prof. Jair Medeiros Jr.)*.
-- **DraganD (2019) — 🏆 1º Lugar EXPOTEC Rio':** Projeto tecnológico na área automotiva e de transportes *(Raian P. C. Machado, Luiz A. A. Figueiredo, Zanon A. S. Jorge, Lucas S. Genuino; c/ Prof. Eden R. Nunes Jr.)*.
-- **Bionic Hand (2020) — 🏆 4º Lugar EXPOTEC:** Protótipo de prótese robótica de mão biônica aplicada à tecnologia assistiva *(Arthur S. L. Prado, Gabriel M. M. C. Glioche, Samuel L. G. de Almeida; c/ Prof. Jair Medeiros Jr.)*.
-- **EcoBoat (2020) — 🏆 4º Lugar EXPOTEC:** Embarcação autônoma sustentável para monitoramento ambiental e coleta de resíduos hídricos *(Isabela H. de Souza, Lays A. D. Ferreira, Patrícia S. Soares; c/ Prof. Jair Medeiros Jr.)*.
+- **DraganD (2019) — 🥇 1º Lugar EXPOTEC Rio':** Projeto tecnológico na área automotiva e de transportes *(Raian P. C. Machado, Luiz A. A. Figueiredo, Zanon A. S. Jorge, Lucas S. Genuino; c/ Prof. Eden R. Nunes Jr.)*.
+- **PCB Express (2019) — 🥇 1º EXPOTEC · 🥈 2º Lugar XIII FECTI:** Prototipadora CNC cartesiana (eixos X/Y) controlada por Arduino UNO e CNC Shield para confecção de placas de circuito impresso via `.gcode` *(Thamiris B. de Paula, Eduardo A. da Silva; c/ Prof. Jair Medeiros Jr.)*.
+- **ToxiScan (2019–2021) — 🏅 4º Lugar EXPOTEC · Finalista XIII FECTI:** Plataforma portátil em Arduino R3 e sensores MQ-2/MQ-7 com display OLED para detecção de gases inflamáveis e tóxicos *(Gabriel R. A. Lima, Marcos S. Guerra, Karlos P. N. Fernandes; c/ Profs. Jair Medeiros Jr. e Leandro Samyn)*.
+- **Alimentador para Pets IoT (2019–2020) — 🥈 2º Lugar EXPOTEC · Finalista XIII FECTI:** Sistema automatizado baseado em NodeMCU (ESP8266) e app Blynk com acionamento remoto e dosagem programada *(Mateus L. P. Gomes, Guilherme D. de Aguiar, Alexandre F. de Souza; c/ Prof. Jair Medeiros Jr.)*.
+- **Bionic Hand (2020) — 🏅 4º Lugar EXPOTEC:** Protótipo de prótese robótica de mão biônica aplicada à tecnologia assistiva *(Arthur S. L. Prado, Gabriel M. M. C. Glioche, Samuel L. G. de Almeida; c/ Prof. Jair Medeiros Jr.)*.
+- **EcoBoat (2020) — 🏅 4º Lugar EXPOTEC:** Embarcação autônoma sustentável para monitoramento ambiental e coleta de resíduos hídricos *(Isabela H. de Souza, Lays A. D. Ferreira, Patrícia S. Soares; c/ Prof. Jair Medeiros Jr.)*.
 - **Eye to Blind: Protótipo de Luva Inteligente (2018):** Tecnologia assistiva com sensor ultrassônico HC-SR04 e feedback tátil via motor vibracall modulado por PWM *(Rafael R. Vianna, Carolina C. M. de Souza, Beatriz S. S. Ribeiro — XII FECTI & SEPEX 2018)*.
 - **SDM — Sistema de Defesa Marítima (2018):** Protótipo de radar embarcado com varredura ultrassônica em motor de passo para prevenção de colisões *(Thamyres C. de Oliveira, Eduardo A. da Silva, Thaiane M. Monteiro — XII FECTI)*.
 - **Protótipo do Veículo do Futuro (2017–2018):** Veículo terrestre autônomo em escala reduzida controlado pelo microcontrolador *Cefetino* *(Arthur C. de Oliveira, Leandro G. de Oliveira, Rafael F. S. Cruz — XII FECTI & SEPEX)*.
