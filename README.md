@@ -113,13 +113,13 @@ O laboratório **MAFis — Mundos Artificiais em Finanças** atua com simulaçõ
 - **2026 | Hugo Fraga de Lima:** *Modelando um Mercado Artificial de Ações com o Framework Mercado Lab.*
 - **2026 | Mauro Felippe Telles:** *Junior Unificação de sistemas corporativos e seus impactos: análise teórica e proposta de implantação do aplicativo InLight.*
 - **2026 | Nicolas Leal dos Santos:** *Desenvolvimento de Interfaces para Pessoas com Baixa Alfabetização Informática: Uma Revisão Sistemática da Literatura.*
-- **2025 | Daniel dos Prazeres Campos:** *Um Estudo Sobre Erros e Opacidade em Grandes Modelos de Linguagem.
+- **2025 | Daniel dos Prazeres Campos:** *Um Estudo Sobre Erros e Opacidade em Grandes Modelos de Linguagem.*
 
 ### Participação em Bancas (Graduação — TCC)
-- **2026 | Yago de Avila Vial:** *A Importância de Boas Práticas de UI e UX nos Serviços Públicos Digitais: Um Estudo Comparativo Entre Plataformas de Alto e Baixo Investimento.
-- **2025 | João Pedro de Souza Tentis:** *Match Movie: Um aplicativo facilitador de escolha de filmes para grupos
-- **2024 | Fernanda Pereira Muniz:** *Aplicação para Otimização da Gestão de Pessoal na Atlântica Soluções*.
-- **2023 | Vanessa Gonçalves Pais da Silva:** *Um Estudo de Caso sobre Problemas de Implantação de Software Off‑the‑Shelf em um Órgão Público Brasileiro*.
+- **2026 | Yago de Avila Vial:** *A Importância de Boas Práticas de UI e UX nos Serviços Públicos Digitais: Um Estudo Comparativo Entre Plataformas de Alto e Baixo Investimento.*
+- **2025 | João Pedro de Souza Tentis:** *Match Movie: Um aplicativo facilitador de escolha de filmes para grupos.*
+- **2024 | Fernanda Pereira Muniz:** *Aplicação para Otimização da Gestão de Pessoal na Atlântica Soluções.*
+- **2023 | Vanessa Gonçalves Pais da Silva:** *Um Estudo de Caso sobre Problemas de Implantação de Software Off‑the‑Shelf em um Órgão Público Brasileiro.*
 
 ---
 
