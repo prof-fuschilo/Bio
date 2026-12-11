@@ -1,12 +1,12 @@
 # [Cristiano Fuschilo](https://prof-fuschilo.github.io/Bio/) <img src="img/professor_perfil_branco.jpeg" alt="Eu" width="200" align="right">
 
-> · Professor da Universidade Federal de Ciencia e Inovação do Rio de Janeiro (**UFCIRJ**)
->
-> · Coordenador do Bacharelado em Sistemas de Informação (**UFCIRJ — Campus Maria da Graça**)
-> 
-> · Pesquisador no **MAFis — Mundos Artificiais em Finanças** (**UFCIRJ** & **PPGI/UFRJ**)
->
-> · Doutorando em Informática (**UFRJ**)
+> Professor da Universidade Federal de Ciencia e Inovação do Rio de Janeiro (**UFCIRJ**)
+
+> Coordenador do Bacharelado em Sistemas de Informação (**UFCIRJ — Campus Maria da Graça**)
+
+> Pesquisador no **MAFis — Mundos Artificiais em Finanças** (**UFCIRJ** & **PPGI/UFRJ**)
+
+> Doutorando em Informática (**UFRJ**)
 
 <p align="left">
   <img src="img/UFCIRJcoloridaMG.png" alt="Logo UFCIRJ — Campus Maria da Graça" height="56" />
@@ -48,22 +48,22 @@ Minha atuação integra **Modelagem Baseada em Agentes (ABMS)**, **Mercados Fina
 
 ## Formação Acadêmica
 
-### 2026 — em andamento | Doutorado em Informática
+### ￭ 2026 — em andamento | Doutorado em Informática
 **Universidade Federal do Rio de Janeiro (UFRJ)**
 - **Tese:** *Agentes Investidores em um Mercado Artificial Simulado à B3: Modelagem Baseada em Agentes Aplicada à Análise de Investidores no Mercado de Ações Brasileira - Mundo Artificial em Finanças*
 - **Orientação:** Prof. Dr. Eber Assis Schmitz · **Coorientação:** Sildenir Alves Ribeiro (Pós-doutorando)
 - **Palavras-chave:** Modelagem Baseada em Agentes, Agentes Inteligentes, Simulação, Mercado de Ações
 
-### 2019 – 2022 | Mestrado em Informática
+### ￭ 2019 – 2022 | Mestrado em Informática
 **Universidade Federal do Rio de Janeiro (UFRJ)**
 - **Dissertação:** *Avaliação de Assistentes Virtuais Inteligentes: Aplicando Análise Envoltória de Dados (DEA)*
 - **Orientação:** Prof. Dr. Eber Assis Schmitz
 - **Palavras-chave:** Assistentes Virtuais Inteligentes, Análise Envoltória de Dados, Avaliação de AVI's
 
-### 2003 – 2003 | Especialização em Análise, Projeto e Gerência de Sistemas
+### ￭ 2003 – 2003 | Especialização em Análise, Projeto e Gerência de Sistemas
 **PUC-Rio** — Carga horária: 540h (`ISPN`)
 
-### 1993 – 1998 | Graduação em Processamento de Dados
+### ￭ 1993 – 1998 | Graduação em Processamento de Dados
 **PUC-Rio** — Título: `Album Digital`
 
 ---
@@ -110,6 +110,14 @@ O laboratório **MAFis — Mundos Artificiais em Finanças** atua com simulaçõ
 - Lógica e Algoritmos (C) · Programação Visual para a Indústria I (C/C++) e II (VB) · Arquitetura e Operação de Computadores · Banco de Dados
 
 ### Orientações Concluídas (Graduação — TCC)
+- **2026 | Hugo Fraga de Lima:** *Modelando um Mercado Artificial de Ações com o Framework Mercado Lab.*
+- **2026 | Mauro Felippe Telles:** *Junior Unificação de sistemas corporativos e seus impactos: análise teórica e proposta de implantação do aplicativo InLight.*
+- **2026 | Nicolas Leal dos Santos:** *Desenvolvimento de Interfaces para Pessoas com Baixa Alfabetização Informática: Uma Revisão Sistemática da Literatura.*
+- **2025 | Daniel dos Prazeres Campos:** *Um Estudo Sobre Erros e Opacidade em Grandes Modelos de Linguagem.
+
+### Participação em Bancas (Graduação — TCC)
+- **2026 | Yago de Avila Vial:** *A Importância de Boas Práticas de UI e UX nos Serviços Públicos Digitais: Um Estudo Comparativo Entre Plataformas de Alto e Baixo Investimento.
+- **2025 | João Pedro de Souza Tentis:** *Match Movie: Um aplicativo facilitador de escolha de filmes para grupos
 - **2024 | Fernanda Pereira Muniz:** *Aplicação para Otimização da Gestão de Pessoal na Atlântica Soluções*.
 - **2023 | Vanessa Gonçalves Pais da Silva:** *Um Estudo de Caso sobre Problemas de Implantação de Software Off‑the‑Shelf em um Órgão Público Brasileiro*.
 
