@@ -1,4 +1,4 @@
-# [Cristiano Fuschilo](https://prof-fuschilo.github.io/Fuschilo/)
+# [Cristiano Fuschilo](https://prof-fuschilo.github.io/Bio/)
 
 > **@prof-fuschilo** · Professor EBTT & Coordenador do Bacharelado em Sistemas de Informação (**UFCIRJ — Campus Maria da Graça**) · Pesquisador no **MAFis — Mundos Artificiais em Finanças** (**UFCIRJ** & **PPGI/UFRJ**) · Doutorando em Informática (**UFRJ**)
 
