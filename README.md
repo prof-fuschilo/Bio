@@ -1,11 +1,11 @@
 # [Cristiano Fuschilo](https://prof-fuschilo.github.io/Bio/) <img src="img/professor_perfil_branco.jpeg" alt="Eu" width="200" align="right">
 
 > Professor da Universidade Federal de Ciencia e Inovação do Rio de Janeiro (**UFCIRJ**)
-
+> 
 > Coordenador do Bacharelado em Sistemas de Informação (**UFCIRJ — Campus Maria da Graça**)
-
+> 
 > Pesquisador no **MAFis — Mundos Artificiais em Finanças** (**UFCIRJ** & **PPGI/UFRJ**)
-
+> 
 > Doutorando em Informática (**UFRJ**)
 
 <p align="left">
