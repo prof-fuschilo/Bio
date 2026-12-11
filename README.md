@@ -118,7 +118,7 @@ O laboratório **MAFis — Mundos Artificiais em Finanças** atua com simulaçõ
 ### Participação em Bancas (Graduação — TCC)
 - **2026 | Yago de Avila Vial:** *A Importância de Boas Práticas de UI e UX nos Serviços Públicos Digitais: Um Estudo Comparativo Entre Plataformas de Alto e Baixo Investimento.*
 - **2025 | João Pedro de Souza Tentis:** *Match Movie: Um aplicativo facilitador de escolha de filmes para grupos.*
-- **2024 | Fernanda Pereira Muniz:** *Aplicação para Otimização da Gestão de Pessoal na Atlântica Soluções.*
+- **2024 | Fernanda Pereira Muniz:** *Aplicação para Otimização da Gestão de Pessoal na Atlântica Soluções: Abordagem Tecnológica para Sincronização de Oportunidades.*
 - **2023 | Vanessa Gonçalves Pais da Silva:** *Um Estudo de Caso sobre Problemas de Implantação de Software Off‑the‑Shelf em um Órgão Público Brasileiro.*
 
 ---
